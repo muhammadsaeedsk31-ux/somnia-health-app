@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/App-hTrlUmqh.js","assets/index-GCZPd5-n.js","assets/dist-COcOCb7M.js"])))=>i.map(i=>d[i]);
+import{a as e,i as t,n,r}from"./index-GCZPd5-n.js";var i=e(t()),a=r(),o=(0,i.lazy)(()=>n(()=>import(`./App-hTrlUmqh.js`),__vite__mapDeps([0,1,2])));function s(){return(0,a.jsx)(i.Suspense,{fallback:(0,a.jsx)(`div`,{style:{minHeight:`100vh`,background:`#EEF3F9`}}),children:(0,a.jsx)(o,{})})}export{s as component};

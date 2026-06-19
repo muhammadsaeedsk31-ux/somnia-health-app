@@ -1,0 +1,6 @@
+{
+	"appId": "com.somnia.health",
+	"appName": "Somnia AI Health",
+	"webDir": "dist/client",
+	"bundledWebRuntime": false
+}
